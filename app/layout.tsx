@@ -2,8 +2,8 @@ import './globals.css';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Aayushi Jewelry | Next.js Clone',
-  description: 'Elegant jewellery storefront inspired by Aayushi',
+  title: 'Jewellery Showcase | Next.js Clone',
+  description: 'Elegant jewellery storefront inspired by curated designs',
 };
 
 export default function RootLayout({

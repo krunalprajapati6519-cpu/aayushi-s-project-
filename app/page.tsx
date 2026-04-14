@@ -27,7 +27,7 @@ const featured = [
   {
     name: 'Rivaah™ Bridal Set',
     style: 'Wedding Classics',
-    image: 'https://aayushimaniar.com/cdn/shop/files/17bcopy.jpg?v=1690460529&width=3000',
+    image: 'https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw3fd145e1/homepage/tanishq-collections/sparkling-desktop.jpg',
   },
   {
     name: 'Minimal Pendant',
@@ -61,8 +61,8 @@ export default function Home() {
     <main>
       <section className="hero">
         <div className="hero-copy">
-          <span className="eyebrow">Aayushi Collections</span>
-          <h1>Discover jewellery inspired by real Aayushi designs.</h1>
+          <span className="eyebrow">Signature Collections</span>
+          <h1>Discover jewellery inspired by real curated designs.</h1>
           <p>Explore sparkling diamond sets, bridal favourites and everyday gold jewellery with a refined storefront presentation.</p>
           <div className="hero-actions">
             <a className="button primary" href="#collections">Shop Collections</a>
@@ -72,7 +72,7 @@ export default function Home() {
         <div className="hero-image">
           <Image
             src="https://amyrasilver.in/cdn/shop/files/DSC02847.jpg?v=1691395040"
-            alt="Aayushi jewellery model"
+            alt="Jewellery model"
             fill
             sizes="(max-width: 1024px) 100vw, 50vw"
             className="hero-img"
@@ -131,7 +131,7 @@ export default function Home() {
         <div className="about-copy">
           <span className="section-label">Why choose us</span>
           <h2>Authentic jewellery with a modern luxury experience.</h2>
-          <p>From heritage bridal collections to everyday gold jewellery, our design showcases trusted Aayushi-inspired craftsmanship and premium finishing.</p>
+          <p>From heritage bridal collections to everyday gold jewellery, our design showcases trusted craftsmanship and premium finishing.</p>
           <div className="feature-list">
             {reasons.map((item) => (
               <div key={item.title} className="feature-card">
@@ -144,7 +144,7 @@ export default function Home() {
         <div className="about-image">
           <Image
             src="https://i.pinimg.com/736x/83/cc/9b/83cc9b55ce1938a290fc146681a9af41.jpg"
-            alt="Aayushi jewellery product"
+            alt="Jewellery product"
             fill
             sizes="(max-width: 1024px) 100vw, 500px"
             className="card-img"
@@ -163,8 +163,8 @@ export default function Home() {
 
       <footer className="footer">
         <div>
-          <p className="footer-title">Aayushi-inspired</p>
-          <p>Premium jewellery showcase built with Next.js and real Aayushi collection imagery.</p>
+          <p className="footer-title">Design-inspired</p>
+          <p>Premium jewellery showcase built with Next.js and curated collection imagery.</p>
         </div>
         <div className="footer-links">
           <a href="#collections">Collections</a>
